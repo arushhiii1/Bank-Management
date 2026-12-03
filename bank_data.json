@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Arushi Gupta",
+    "age": 18,
+    "email": "arushi9575@gmail.com",
+    "phone": "9425479761",
+    "pin": "f8638b979b2f4f793ddb6dbd197e0ee25a7a6ea32b0ae22f5e3c5d119d839e75",
+    "account_no": "h67&V4",
+    "balance": 0
+  },
+  {
+    "name": "sonam gupta",
+    "age": 19,
+    "email": "arushi9575@gmail.com",
+    "phone": "9575534495",
+    "pin": "cccd34d95dc5294d17177274e6a7b25a569fda7d823f2aa59ba63dfba9f8e013",
+    "account_no": "2$R23K",
+    "balance": 9000
+  },
+  {
+    "name": "Raj Gautam",
+    "age": 23,
+    "email": "raj2637@gmail.com",
+    "phone": "9875643243",
+    "pin": "6a95bbab63d587b596398c4bd7e91a132f24032d2007d107e5ea71967724b092",
+    "account_no": "13&4qH",
+    "balance": 4000
+  }
+]
